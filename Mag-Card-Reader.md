@@ -37,14 +37,14 @@ Sets the Mag Card Reader light to yellow.
 Sets the Mag Card Reader light to red.
 
 ## Events
-### `os.pullEvent("mag_swipe")`
+### `"mag_swipe"`
 This event is fired when a Mag Card is swiped.
 This returns:
 * `side: string` The side the Mag Card Reader is attached to.
 * `uuid: string` The unique id of the Mag Card
 * `data: string` The data writen on the Mag Card
 
-### `os.pullEvent("mag_write")`
+### `"mag_write"`
 This event is fired when a Mag Card is written.
 This returns:
 * `side: string` The side the Mag Card Reader is attached to.
