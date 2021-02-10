@@ -9,3 +9,43 @@ To be crafted, the Mag Card Reader requires:
 * 1 iron ingot
 
 ![Shaped crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_mag_card_reader.png)
+
+### Mag Card
+To be crafted, the Mag Card requires:
+* 1 paper
+* 1 redstone
+* 1 iron ingot
+
+![Shapeless crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_mag_card.png)
+
+## Methods
+The wraped peripheral will be named `reader`
+
+### `reader.write(data: string): nil`
+Writes the string `data` on the next swiped mag card.
+
+### `reader.cancelWrite(): nil`
+Cancels the previoulsly scheduled mag card write.
+
+### `reader.lightGreen(): nil`
+Sets the Mag Card Reader light to green.
+
+### `reader.lightYellow(): nil`
+Sets the Mag Card Reader light to yellow.
+
+### `reader.lightRed(): nil`
+Sets the Mag Card Reader light to red.
+
+## Events
+### `os.pullEvent("mag_swipe")`
+This event is fired when a Mag Card is swiped.
+This returns:
+* `side: string` The side the Mag card reader is attached to.
+* `uuid: string` The unique id of the Mag Card
+* `data: string` The data writen on the Mag Card
+
+### `os.pullEvent("mag_write")`
+This event is fired when a Mag Card is written.
+This returns:
+* `side: string` The side the Mag card reader is attached to.
+* `uuid: string` The unique id of the Mag Card
