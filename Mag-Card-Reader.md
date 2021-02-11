@@ -1,8 +1,8 @@
 This peripheral allows you to read and write data from magnetic cards.
 
-## Crafting
+# Crafting
 
-### Mag Card Reader
+## Mag Card Reader
 To be crafted, the Mag Card Reader requires:
 * 7 stone blocks
 * 1 redstone
@@ -10,7 +10,7 @@ To be crafted, the Mag Card Reader requires:
 
 ![Shaped crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_mag_card_reader.png)
 
-### Mag Card
+## Mag Card
 To be crafted, the Mag Card requires:
 * 1 paper
 * 1 redstone
@@ -18,7 +18,7 @@ To be crafted, the Mag Card requires:
 
 ![Shapeless crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_mag_card.png)
 
-## Methods
+# Methods
 The wraped peripheral will be named `reader`
 
 ### `reader.write(data: string): nil`
@@ -36,7 +36,7 @@ Sets the Mag Card Reader light to yellow.
 ### `reader.lightRed(): nil`
 Sets the Mag Card Reader light to red.
 
-## Events
+# Events
 ### `mag_swipe`
 This event is fired when a Mag Card is swiped.
 This returns:
