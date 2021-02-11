@@ -4,8 +4,8 @@ A Database Disk must be inserted inide the databse to function. Every disk holds
 
 _Note: The helpers are a WIP feature so they are not documented yet, even if they are present ingame._
 
-## Crafting
-### Database
+# Crafting
+## Database
 To be crafted, the Database requires:
 * 6 stone blocks
 * 1 redstone
@@ -14,7 +14,7 @@ To be crafted, the Database requires:
 
 ![Shaped crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_database.png)
 
-### Database Disk
+## Database Disk
 To be crafted, the Database Disk requires:
 * 1 redstone
 * 3 iron ingots
@@ -22,7 +22,7 @@ To be crafted, the Database Disk requires:
 
 ![Shaped crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_database_disk.png)
 
-## Methods
+# Methods
 The wraped peripheral will be named `database`
 ### `database.idDiskInserted(): boolean`
 This checks if Database Disk is inserted inside the Database
@@ -50,13 +50,13 @@ Throws an error if no disk is inserted or if there was a problem with the SQL.
 ### `database.prepareStatement(sql: string): table`
 This prepares the provided `sql` request for the database, and returns a prepared statement.
 
-## Result Structure
+# Result Structure
 This structure is returned by every call to the database.
-### Parameters:
+## Parameters:
 1. `type: string` This is the type of the result. May be `"update"`, `"query"`, or `"error"`
 2. `data: number / table / string`  the data associated with this response. I repesents the number of updated entries if `type = "update"`, the returned table if `type = "query"`, and a summary od the error if `type = "error"`.
 
-## Prepared Statement Structure
+# Prepared Statement Structure
 This structure is returned by the `prepareStatement` method.
 ## Methods
 The structure will be named `statement`
@@ -72,8 +72,14 @@ This executes the Prepared Statement, and returns a Result structure.
 
 Throws an error if no disk is inserted or if there was a problem with the SQL.
 
-## Events
+# Events
 
 ### `database_attached`
+This event is fired when a Database Disk is inserted inside the Database. This returns:
+1. `side: string` The side the Database is attached to.
+2. `uuid: string` The id of the Database Disk.
+3. `name: string` The name of the Database Disk.
 
 ### `database_detached`
+This event is fired when a Database Disk is removed from the Database. This returns:
+1. `side: string` The side the Database is attached to.
