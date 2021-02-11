@@ -1,6 +1,6 @@
 This peripheral provides cryptography functions (encryption, hash, and key generation) to be used.
 
-## Crafting
+# Crafting
 
 To be crafted the Cryptographic Accelerator requires:
 * 6 stone blocks
@@ -9,7 +9,7 @@ To be crafted the Cryptographic Accelerator requires:
 
 ![Shaped crafting recipe](https://github.com/BastouP411/bperipherals/blob/master/wiki/craft_cryptographic_accelerator.png)
 
-## Methods
+# Methods
 The wraped peripheral will be named `crypto`
 
 ### `crypto.encodeBase64(data: string): string`
