@@ -1,5 +1,7 @@
 This peripheral allows you to read and write data from magnetic cards.
 
+![Mag Card Reader](https://github.com/BastouP411/bperipherals/blob/master/wiki/image_mag_card_reader.png)
+
 # Crafting
 
 ## Mag Card Reader
