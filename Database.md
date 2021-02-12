@@ -4,6 +4,8 @@ A Database Disk must be inserted inide the databse to function. Every disk holds
 
 _Note: The helpers are a WIP feature so they are not documented yet, even if they are present ingame._
 
+![Database](https://github.com/BastouP411/bperipherals/blob/master/wiki/image_database.png)
+
 # Crafting
 ## Database
 To be crafted, the Database requires:
