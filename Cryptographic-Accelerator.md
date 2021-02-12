@@ -1,5 +1,7 @@
 This peripheral provides cryptography functions (encryption, hash, and key generation) to be used.
 
+![Cryptographic Accelerator](https://github.com/BastouP411/bperipherals/blob/master/wiki/image_cryptographic_accelerator.png)
+
 # Crafting
 
 To be crafted the Cryptographic Accelerator requires:
