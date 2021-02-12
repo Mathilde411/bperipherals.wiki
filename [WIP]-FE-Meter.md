@@ -2,6 +2,8 @@ This peripheral allows you to measure the energy flow passing inside it and to r
 
 _NOTE: This is still a WIP, and is only avaliable in creative mode, to be tested._
 
+![FE Meter](https://github.com/BastouP411/bperipherals/blob/master/wiki/image_fe_meter.png)
+
 # Crafting
 
 Not avaliable yet.
