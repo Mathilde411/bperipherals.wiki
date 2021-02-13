@@ -26,7 +26,7 @@ To be crafted, the Database Disk requires:
 
 # Methods
 The wraped peripheral will be named `database`
-### `database.idDiskInserted(): boolean`
+### `database.isDiskInserted(): boolean`
 This checks if Database Disk is inserted inside the Database
 
 ###  `database.getDatabaseId(): string`
