@@ -2,6 +2,12 @@ This peripheral allows the user to use a SQL database. basic SQL, prepared reque
 
 A Database Disk must be inserted inide the databse to function. Every disk holds a separate database and keeps it when transfered to another Database peripheral.
 
+This peripheral uses SQLite databases, and as such it uses the SQL language for requests and prepared requests.
+
+If you want to learn more about it:
+ * [SQLite language](https://sqlite.org/lang.html)
+ * [Prepared Statements](https://en.wikipedia.org/wiki/Prepared_statement)
+
 _Note: The helpers are a WIP feature so they are not documented yet, even if they are present ingame._
 
 ![Database](https://github.com/BastouP411/bperipherals/blob/master/wiki/image_database.png)
@@ -49,8 +55,12 @@ This executes the provided `sql` string on the database, and returns a result st
 
 Throws an error if no disk is inserted or if there was a problem with the SQL.
 
+_Note: This uses the [SQLite language](https://sqlite.org/lang.html)_
+
 ### `database.prepareStatement(sql: string): table`
 This prepares the provided `sql` request for the database, and returns a prepared statement.
+
+_Note: This uses the [SQLite language](https://sqlite.org/lang.html) and returns a [Prepared Statement](https://en.wikipedia.org/wiki/Prepared_statement)_
 
 # Result Structure
 This structure is returned by every call to the database.
