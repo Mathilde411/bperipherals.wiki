@@ -52,3 +52,4 @@ This returns:
 1. `side: string` The side the Mag Card Reader is attached to.
 2. `uuid: string` The unique id of the Mag Card.
 3. `newData: string` The data written on the card.
+3. `oldData: string` The data previously written on the card.
