@@ -23,8 +23,8 @@ To be crafted, the Mag Card requires:
 # Methods
 The wraped peripheral will be named `reader`
 
-### `reader.write(data: string): nil`
-Writes the string `data` on the next swiped mag card.
+### `reader.write(data: string, [label: string]): nil`
+Writes the string `data` on the next swiped mag card, and sets the card label to `label`.
 
 ### `reader.cancelWrite(): nil`
 Cancels the previoulsly scheduled mag card write.
