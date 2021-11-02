@@ -4,6 +4,8 @@ A Database Disk must be inserted inide the databse to function. Every disk holds
 
 This peripheral uses SQLite databases, and as such it uses the SQL language for requests and prepared requests.
 
+The maximum size of a Database Disk can be set in the server config file.
+
 If you want to learn more about it:
  * [SQLite language](https://sqlite.org/lang.html)
  * [Prepared Statements](https://en.wikipedia.org/wiki/Prepared_statement)
