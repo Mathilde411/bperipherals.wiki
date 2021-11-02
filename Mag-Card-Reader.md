@@ -1,5 +1,7 @@
 This peripheral allows you to read and write data from magnetic cards.
 
+The maximum size of data stored in a Mag Card can be set in the server config file.
+
 ![Mag Card Reader](https://github.com/BastouP411/bperipherals/blob/master/wiki/image_mag_card_reader.png)
 
 # Crafting
